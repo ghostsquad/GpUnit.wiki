@@ -2,8 +2,8 @@
 * [[Installation]]
 * [[Quickstart]]
 * [[Understanding GpUnit]]
-* [[Writing Tests]]
-* [[Running Tests]]
+* [[Writing Tests]] *
+* [[Running Tests]] *
 * [[Extensibility]]
 * [Samples](https://github.com/ghostsquad/GpUnit/tree/master/Samples)
 
@@ -17,10 +17,12 @@
 
 **Help**
 * [[Frequently Asked Questions]]
-* [[Help Topics]]
-* [[Release Notes]]
+* [[Help Topics]] *
+* [[Release Notes]] *
 * [[Glossary]]
 
 **Contributing**
-* [[How To Contribute]]
-* [[Styles/Guides]]
+* [[How To Contribute]] *
+* [[Style Guide]] *
+
+_* Drilldown_
