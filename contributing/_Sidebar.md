@@ -1,1 +1,0 @@
-[**_Home_**](Home) > [**Contributing**](Contributing)
