@@ -1,1 +1,1 @@
-Welcome to the PoshUnit wiki!
+Welcome to the GpUnit wiki!
