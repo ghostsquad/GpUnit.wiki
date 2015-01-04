@@ -1,11 +1,11 @@
 **Getting Started**
-* [[Install]]
+* [[Installation]]
 * [[Quickstart]]
 * [[Understanding GpUnit]]
 * [[Writing Tests]]
 * [[Running Tests]]
 * [[Extensibility]]
-* [[Samples]]
+* [Samples](https://github.com/ghostsquad/GpUnit/tree/master/Samples)
 
 **Debugging**
 * [[How To Debug a Test]]
@@ -19,6 +19,7 @@
 * [[Frequently Asked Questions]]
 * [[Help Topics]]
 * [[Release Notes]]
+* [[Glossary]]
 
 **Contributing**
 * [[How To Contribute]]
